@@ -140,9 +140,7 @@ financial-sentiment-finetuning
 
 ## Dataset
 
-**FinancialPhraseBank** (Malo et al., 2014)  
-Sentences from financial news on LexisNexis, labelled by 16 domain experts.  
-We use the `sentences_allagree` subset 
+**FinancialPhraseBank** (Malo et al., 2014)  and `sentences_allagree` 
 
 | Split | Examples |
 |---|---|
