@@ -6,6 +6,10 @@
 ![Method](https://img.shields.io/badge/Method-QLoRA-orange)
 ![GPU](https://img.shields.io/badge/GPU-Free%20T4-green)
 
+Medium Story about this project: 
+
+https://medium.com/@samiyaalam1710/i-fine-tuned-a-3-2-billion-parameter-ai-model-in-11-minutes-for-free-19a2f2f5bc64
+
 ---
 
 ## Results
